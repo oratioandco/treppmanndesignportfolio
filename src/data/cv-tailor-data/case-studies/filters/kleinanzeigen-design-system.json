@@ -1,0 +1,62 @@
+{
+  "slug": "kleinanzeigen-design-system",
+  "aliases": [
+    "kleinanzeigen-design-system-lead"
+  ],
+  "title": "A Design System Built for AI, and the Teams Around It",
+  "subtitle": "Token infrastructure in code that coding agents can read, and a multi-platform system owned with engineering",
+  "theme": "default",
+  "show_all_label": "Show more work",
+  "cv": {
+    "href": "/documents/tobias-treppmann-cv-kleinanzeigen-design-system.pdf",
+    "label": "Download CV (PDF)",
+    "note": "Tailored for the Design System Lead role"
+  },
+  "bio": {
+    "short": "I build design systems in code for AI-assisted work. At Bibel TV I served four token tiers as an API to three engineering teams. Checks in the build refuse values from outside the system. At Ninox I owned the design system across web, iOS and Android, used by three product teams, and led five direct reports.",
+    "long": "At Bibel TV I was Head of Product Design and also product manager and product owner for the app redesign. I built the design system as a token architecture in four tiers, from primitives to page or view. It is delivered as an API and read by three engineering teams. Design parameters come from the server, so a design change reaches the native app without an app release. I set the priorities for the agency developers building on the tokens. For the design system and tokens in the Android app (release 6.0, in beta), 95–100% of the code comes verbatim from my prototype.\n\nThe system is built for AI-assisted work. Storybook is the source of truth, and Claude gets a closed token vocabulary through a design-system MCP. Checks that run identically on a laptop and in CI refuse an unresolved token reference or a value hardcoded into a component. I also got the product managers and owners building with AI: Claude Code, GitHub with Spec Kit, MCP servers and individual tutorial sessions. Far more of the product is now built in-house. A live color API computes a readable theme from each video's artwork and checks contrast for light and dark themes.\n\nBefore that I owned the Ninox design system across web, iOS and Android, used by three product teams. I consolidated and grew it, established joint governance with engineering and set the priorities for the engineers working on it. At the same time I led five direct reports across product design and UX writing. I built my own leveling framework, hired two and promoted two. At ChurchDesk I ran the European Accessibility Act audit, and both findings were fixed and shipped. I like building software for people trying to get something done, and selling what you no longer need is about as everyday as it gets.",
+    "context": {
+      "company": "Kleinanzeigen is Germany's largest classifieds marketplace, part of Adevinta. It is turning its multi-platform design system into the foundation for AI-driven product development in Product and UX.",
+      "role": "Design System Lead: owns the system as a product across iOS, Android and Web and leads the engineers who build it. Also helps lead Product and UX through the AI transformation. Reports to the Director User Experience.",
+      "emphasis": "Lead with the pairing. First, a design system built in code for AI-assisted work: token API, build checks, MCP, measured code share. Second, a multi-platform system owned at Ninox: three product teams, joint governance, priorities set for the engineers. Then PM/PO enablement as AI-transformation leadership, then accessibility."
+    }
+  },
+  "case_studies": [
+    {
+      "id": "bibeltv-llm-safe-design-system",
+      "visibility": "featured",
+      "order": 1,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-design-system-api",
+      "visibility": "featured",
+      "order": 2,
+      "format_override": "executive"
+    },
+    {
+      "id": "leading-a-team-is-a-design-problem",
+      "visibility": "featured",
+      "order": 3,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-app-redesign",
+      "visibility": "browseable",
+      "order": 4,
+      "format_override": "executive"
+    },
+    {
+      "id": "datameer-data-dense-analytics",
+      "visibility": "browseable",
+      "order": 5,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-color-api",
+      "visibility": "hidden",
+      "order": 6,
+      "format_override": "executive"
+    }
+  ]
+}
