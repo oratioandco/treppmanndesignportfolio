@@ -1,0 +1,68 @@
+{
+  "slug": "zalando-design-systems",
+  "aliases": [
+    "zalando-head-of-product-design-design-systems"
+  ],
+  "title": "A Design System Others Can Build On, and the Team Around It",
+  "subtitle": "Token infrastructure that gives product teams room inside one system, and a design team led while owning a multi-platform system",
+  "theme": "default",
+  "show_all_label": "Show more work",
+  "cv": {
+    "href": "/documents/tobias-treppmann-cv-zalando-design-systems.pdf",
+    "label": "Download CV (PDF)",
+    "note": "Tailored for the Head of Product Design, Design Systems role"
+  },
+  "bio": {
+    "short": "I build design systems the wider organization can use easily, and I've led the design teams around them. At Bibel TV I built a four-tier token API to serve iOS, Android, web and connected TV from one source. Several products run on it. At Ninox I led five direct reports while owning the design system across web and the native iOS and Android apps.",
+    "long": "At Bibel TV I was Head of Product Design and also product manager and product owner for the app redesign. I built the design system as a token architecture in four tiers, from primitives to page or view. It is delivered as an API, built to serve iOS, Android, web and connected TV from one source. Several products run on it, and separate engineering teams, agency and in-house, read it. Primitives stay fixed and the middle tiers are the contract; the page and view tier is where a product team gets room. Design parameters come from the server, so a design change reaches the native app without an app release. For the design system and tokens in the Android app (release 6.0, in beta), 95–100% of the code comes verbatim from my prototype.\n\nQuality is held in the build. Storybook is the source of truth, and checks that run identically on a laptop and in CI refuse values from outside the system. A design-system MCP keeps coding agents on governed values. The redesign brings Bibel TV's 2025 on-air brand into the app: I chose the product typefaces, one pairing across platforms. A live color API computes a readable theme from each video's artwork and checks contrast for light and dark themes. I tested the design and token system with a product manager as its launch partner. Then I got the product managers and owners building with AI: Claude Code, GitHub with Spec Kit, MCP servers and individual tutorial sessions. Far more of the product is now built in-house.\n\nBefore that I owned the Ninox design system across web and the native iOS and Android apps, used by multiple product teams. I consolidated and grew it, established joint governance with engineering and kept a regular exchange with the designers who used it. At the same time I led five direct reports across product design and UX writing, with my own leveling framework, hiring and promotions. At Spreadshirt, research ran on a recurring basis, and shop-owner research moved the product from a full automation vision to a balanced approach. I'd like to lead a design-systems team at a platform where that work reaches millions of people.",
+    "context": {
+      "company": "Zalando is Europe's leading online platform for fashion and lifestyle, with a product design community of over 100 designers and researchers. Its central design system is moving beyond UI consistency so the wider organization can benefit from it easily.",
+      "role": "Head of Product Design for Zalando Design Systems. Leads and grows the team behind principles, components, guidelines, styles and their tools. Hands-on in facilitation, research and design direction, and supports product teams applying the system around their own constraints.",
+      "emphasis": "Lead with the system as infrastructure he built: token API, several products, page/view tier as room for product teams, quality in the build. Then design leadership while owning the Ninox multi-platform system. Then prototyping enablement, brand translated into a system, and research."
+    }
+  },
+  "case_studies": [
+    {
+      "id": "bibeltv-design-system-api",
+      "visibility": "featured",
+      "order": 1,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-llm-safe-design-system",
+      "visibility": "featured",
+      "order": 2,
+      "format_override": "executive"
+    },
+    {
+      "id": "leading-a-team-is-a-design-problem",
+      "visibility": "featured",
+      "order": 3,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-app-redesign",
+      "visibility": "browseable",
+      "order": 4,
+      "format_override": "executive"
+    },
+    {
+      "id": "spreadshirt-user-research-strategy",
+      "visibility": "browseable",
+      "order": 5,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-color-api",
+      "visibility": "hidden",
+      "order": 6,
+      "format_override": "executive"
+    },
+    {
+      "id": "datameer-data-dense-analytics",
+      "visibility": "hidden",
+      "order": 7,
+      "format_override": "executive"
+    }
+  ]
+}
