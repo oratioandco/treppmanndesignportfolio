@@ -1,62 +1,75 @@
 {
   "slug": "almedia",
   "aliases": [
+    "almedia-director-of-product-design",
     "almedia-head-of-product-design"
   ],
-  "title": "A Design Leader Who Never Stopped Building",
-  "subtitle": "Prototypes that run against real APIs, a quality bar the build enforces, and research that has changed a product's direction",
+  "title": "Product and Design in One Seat, Built with AI",
+  "subtitle": "A roadmap owned, a design team led, and prototypes engineering builds from",
   "theme": "default",
   "show_all_label": "Show more work",
   "cv": {
     "href": "/documents/tobias-treppmann-cv-almedia.pdf",
     "label": "Download CV (PDF)",
-    "note": "Tailored for the Head of Product Design role"
+    "note": "Tailored for the Director of Product & Design role"
   },
   "bio": {
-    "short": "I lead design functions and I still build. I prototype in real code against real production APIs, and engineering ships from that code. The quality bar lives in the build rather than in the review.",
-    "long": "I lead design functions and I still build. At Ninox I ran design and, for four months, product as well. Nine people across design, UX writing, product management and data science. I hired two, promoted two, and coached a design lead through a relationship with engineering that was going badly. The last year has been deliberately hands-on. At Bibel TV I owned UI quality across iOS, Android, web and connected TV. I prototyped in real code against real production APIs rather than in specs, and engineering shipped from that code. The part I would bring to a consumer product is where I put the quality bar. Not in review — in the build. Six checks run identically on a laptop and in CI, and they refuse work that has left the system. Two were written against mistakes I watched an AI assistant make: a token reference that does not resolve, and a color hardcoded into a component. Neither shows up as a visual difference, so the build is the only place they surface.\n\nThe color engine is the craft half of the same instinct. K-means clustering in OKLCH rather than RGB, so artwork-driven themes carry even perceptual weight across a grid. WCAG contrast validated inside the algorithm, so nothing ships failing it. At ChurchDesk a booking capability cut coordination time by 70% with 90% acceptance. And research has changed a company's direction: at Spreadshirt leadership wanted a 60-second automated journey. Interviews with shop owners found that the design step was the part they valued most, and the strategy moved.",
+    "short": "I hold product and design in one seat, and I build with AI. At ChurchDesk I owned the platform roadmap for about ten engineers. At Ninox I led design and product together. At Bibel TV I designed the app redesign and was its product manager and product owner, and engineering builds on my prototype code.",
+    "long": "At ChurchDesk I owned product management for the main platform, with about ten engineers building to my roadmap. I planned capacity against the FTE days we actually had and cut or deferred website-editor and calendar requests so booking shipped whole. The internal plan for booking was a standalone add-on module. I built it into the platform instead. It launched with the first customer and then went to all customers, for funerals, room rentals, baptisms and weddings.\n\nAt Ninox I led Product and Design together as interim Head of Product: nine people across design, UX writing, product management and data science. With the product managers I ran one-on-ones, set priorities and reviewed specs. I led five designers and UX writers with my own leveling framework, hiring and two promotions. I sat on the Senior Leadership Team.\n\nAt Bibel TV I designed the streaming app redesign and was also its product manager and product owner. I wrote and prioritized the tickets engineering worked from. I prototype in real code with AI. 64% of the code behind the redesigned Android Home and detail views (release 6.0, in beta) comes verbatim from my prototype. For the design system and tokens it is 95–100%. I redesigned the entry to the app's AI Bible-passage finder, a button that became a self-explaining input with five typed example prompts. Weekly starts rose 153% on iOS and 85% on Android, and I analyzed the usage data. I decided what got tested and set up the tracking for the new screens and events. I built an AI Bible chat app for Bibel TV in about two months. I also enabled product managers to build with Claude Code, Spec Kit and MCP. I'd like to bring that whole loop, from the problem to the shipped screen and its numbers, to a consumer app at scale.",
     "context": {
-      "company": "Almedia",
-      "role": "Head of Product Design",
-      "emphasis": "Hands-on first, because the posting says 'highly hands-on' in its opening line and 'ready to dive into the details' in its closing one. Then craft as something implemented rather than asserted, then coaching a team, then the data-driven habit. Spreadshirt is the consumer evidence and it is a strong one, so it carries the third clause of the subtitle and leads the browseable set."
+      "company": "Almedia builds Freecash, a rewards app used by 95M+ people. Bootstrapped and profitable, with a horizontal structure where product works across Engineering, Data, marketing and Growth.",
+      "role": "Director of Product & Design. Owns product areas end to end and leads the design team. Works directly with the VP of Product and the founder, and makes product and design AI-native.",
+      "emphasis": "Lead with product ownership held together with design leadership (ChurchDesk roadmap and cuts, Ninox nine people across both functions, Bibel TV PM/PO and designer). Then AI-native building with the measured code share. Then the AI feature lift with his own data work and tracking, as two separate claims."
     }
   },
   "case_studies": [
     {
-      "id": "bibeltv-llm-safe-design-system",
+      "id": "bibeltv-ai-prototyping",
       "visibility": "featured",
       "order": 1,
-      "format_override": "in-depth"
+      "format_override": "executive"
+    },
+    {
+      "id": "churchdesk-booking-system",
+      "visibility": "featured",
+      "order": 2,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-app-redesign",
+      "visibility": "browseable",
+      "order": 3,
+      "format_override": "executive"
     },
     {
       "id": "leading-a-team-is-a-design-problem",
-      "visibility": "featured",
-      "order": 2
+      "visibility": "browseable",
+      "order": 4,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-llm-safe-design-system",
+      "visibility": "browseable",
+      "order": 5,
+      "format_override": "executive"
     },
     {
       "id": "spreadshirt-user-research-strategy",
       "visibility": "browseable",
-      "order": 3
-    },
-    {
-      "id": "bibeltv-ai-prototyping",
-      "visibility": "browseable",
-      "order": 5
-    },
-    {
-      "id": "bibeltv-design-system-api",
-      "visibility": "browseable",
-      "order": 6
-    },
-    {
-      "id": "churchdesk-booking-system",
-      "visibility": "browseable",
-      "order": 7
+      "order": 6,
+      "format_override": "executive"
     },
     {
       "id": "bibeltv-color-api",
-      "visibility": "browseable",
-      "order": 8
+      "visibility": "hidden",
+      "order": 7,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-design-system-api",
+      "visibility": "hidden",
+      "order": 8,
+      "format_override": "executive"
     }
   ]
 }
