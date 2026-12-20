@@ -18,8 +18,8 @@
   "role": "Head of Product Design",
   "team": "Solo build in partnership with the viewer-services team, Hamburg/Berlin",
   "duration": "2025 \u2013 2026",
-  "status": "in-progress",
-  "last_updated": "2026-10-22",
+  "status": "published",
+  "last_updated": "2026-12-20",
   "format_priority": [
     "in-depth"
   ],
@@ -98,7 +98,7 @@
       "type": "narrative",
       "mark": "The rollout",
       "headline": "Optional, a week to try it, and won over on the hardest letter",
-      "content": "I showed the assistant to the team and ran the introduction myself. Whoever wanted to tried it on their own for a week. One-to-one sessions followed. The team lead encouraged all of it and required none of it.\n\nThe turn came from a letter like the one at the top. One of the two holdouts tried the assistant on exactly that kind of complaint: complex, closely argued, many points at once. The draft answered every point, in the handbook's tone and the house voice, and they were amazed. By hand, they said, it would have taken hours at least. They have used it regularly since.\n\nThe second holdout was skeptical of AI in general. Later they told me they use it regularly too, and looking back, both saw it as a tool they stay in control of. This is where rollouts stall: a tool demoed on an easy example, then left unused."
+      "content": "I showed the assistant to the team and ran the introduction myself. Whoever wanted to tried it on their own for a week. One-to-one sessions followed. The team lead encouraged all of it and required none of it.\n\nThe turn came from a letter like the one at the top. One of the two holdouts tried the assistant on exactly that kind of complaint: complex, closely argued, many points at once. Trying it on that letter was their own idea. The draft answered every point, in the handbook's tone and the house voice, and they were amazed. By hand, they said, it would have taken hours at least. They have used it regularly since.\n\nThe second holdout was skeptical of AI in general. Later they told me they use it regularly too, and looking back, both saw it as a tool they stay in control of. This is where rollouts stall: a tool demoed on an easy example, then left unused."
     },
     {
       "type": "narrative",
