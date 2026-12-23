@@ -1,0 +1,46 @@
+{
+  "slug": "emagine",
+  "aliases": [
+    "emagine-arbeitspaketverantwortlicher-ux"
+  ],
+  "title": "Digital Projects Led with a UX Background",
+  "subtitle": "Project and product responsibility with a UX background",
+  "theme": "default",
+  "show_all_label": "Show more work",
+  "cv": {
+    "href": "/documents/tobias-treppmann-cv-emagine.pdf",
+    "label": "Download CV (PDF)",
+    "note": "CV in German"
+  },
+  "bio": {
+    "short": "I steer digital projects from scope to delivery and bring the user's perspective in. At ChurchDesk I led a booking project as project lead and the customer's main contact. It met its fixed deadline and budget, then shipped to every customer.",
+    "long": "At ChurchDesk I was project lead for a booking project and the customer's main contact. I worked with the customer's project lead in recurring calls, checked the concept with pastors and funeral directors, and designed the solution. It met its fixed deadline and budget. We built booking into the calendar and forms customers already used, and it then shipped to every customer. I also planned capacity for the platform roadmap, from estimates and available working days.\n\nAt Bibel TV I was responsible for product management of the app redesign and a new AI Bible chat app at the same time. I steered the external agencies building the redesign, and wrote and prioritized the tickets engineering worked from.\n\nMy background is UX. At Datameer I led the UX team for a data analytics platform used by leading US, Canadian and UK banks and insurers. I researched in person with bank and insurance customers in the US. I also led design and user research for a new data platform from concept to product release.",
+    "context": {
+      "company": "emagine places consultants in technology and transformation projects.",
+      "role": "Plans and steers project work across business units, design and development, with a UX background.",
+      "emphasis": "Lead with the booking project: project lead, main customer contact, deadline and budget met, shipped to every customer. Then agencies and parallel initiatives at Bibel TV. Then UX for users at banks and insurers."
+    }
+  },
+  "case_studies": [
+    {
+      "id": "churchdesk-booking-system",
+      "visibility": "featured",
+      "order": 1,
+      "format_override": "executive"
+    },
+    {
+      "id": "datameer-data-dense-analytics",
+      "visibility": "featured",
+      "order": 2,
+      "format_override": "executive"
+    },
+    {
+      "id": "bibeltv-app-redesign",
+      "visibility": "browseable",
+      "order": 3,
+      "format_override": "executive"
+    }
+  ],
+  "tagline": "Project and product responsibility with a UX background",
+  "work_intro": "Selected work: a booking project led through design and delivery, and research with users at banks and insurers"
+}
