@@ -1,7 +1,7 @@
 {
   "_generated_by": "engine/bin/export_policy.py in oratioandco/my-cv-tailor — DO NOT EDIT BY HAND",
   "_source": "engine/policy/policy.yaml",
-  "_source_commit": "4a53c944",
+  "_source_commit": "77dcb770",
   "employers": [
     "Bibel TV",
     "ChurchDesk",
@@ -37,6 +37,13 @@
       "pattern": "\\b8[23](?:[.,]\\d)?\\s?%[^.!?]{0,90}?\\b(?:light|mixed|dark|palette|colou?r)\\b|\\b(?:light|mixed|palette|colou?r|dark-only)\\b[^.!?]{0,90}?\\b8[23](?:[.,]\\d)?\\s?%|\\b5[01](?:[.,]\\d)?\\s?%[^.!?]{0,60}?\\bchose\\s+light|\\b17(?:[.,]\\d)?\\s?%[^.!?]{0,60}?\\bdark\\s+alone",
       "message": "The survey light-mode preference figure. Withdrawn 2026-10-10. Tobias's own Feb 2026 analysis classes the A/B/C colour comparison as \"nicht auswertbar\"; Tobias: \"that number may have been about general approval and preference for the new design over the old, not the light mode preference.\"",
       "fix": "State the qualitative finding: shown the new design in dark mode, respondents called it too gloomy and uninviting; the core need they named was brightness and readability. If a number is wanted, the survey's approval figures are 55% positive raw (n=264), 59% cleaned, 84% among 18-40 — about the new design overall, never about light mode."
+    },
+    {
+      "id": "BT-019",
+      "kind": "regex",
+      "pattern": "\\b(?:daily work|everyday work|regular use|in use|uses?|used|using)\\b[^.!?\\n]{0,40}?\\b(?:whole|entire) team\\b|\\b(?:whole|entire) team\\b[^.!?\\n]{0,20}?\\b(?:uses?|does|is using)\\b(?! not)|\\b(?:nutzt|nutzen|Alltag)\\b[^.!?\\n]{0,40}?\\bganzen? Team\\b|\\bganzen? Team\\b[^.!?\\n]{0,30}?\\b(?:nutzt|Alltag)\\b",
+      "message": "Adoption claim about a whole team. Not a confirmed figure.",
+      "fix": "\"Part of daily work there, though not every letter is written with it.\" German: \"Heute gehört er dort zum Alltag.\""
     },
     {
       "id": "BT-001",
