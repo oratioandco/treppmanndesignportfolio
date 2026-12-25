@@ -19,7 +19,7 @@
   "team": "Solo build in partnership with the viewer-services team, Hamburg/Berlin",
   "duration": "2025 – 2026",
   "status": "published",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-25",
   "format_priority": [
     "in-depth"
   ],
@@ -44,7 +44,7 @@
         },
         {
           "label": "What changed",
-          "value": "Complex letters with many points take minutes instead of hours. New and part-time colleagues answer in the house voice from the start. Both early holdouts now use it regularly. These are the team's observations, not a per-letter measurement."
+          "value": "Complex letters with many points take minutes instead of hours. New and part-time colleagues answer in the house voice from the start. Both early holdouts now use it regularly."
         },
         {
           "label": "Three takeaways",
@@ -104,7 +104,7 @@
       "type": "narrative",
       "mark": "The result",
       "headline": "Faster replies, and the house voice from the first day",
-      "content": "Complex letters with many points at once now take minutes instead of hours, because the assistant gives an immediate starting point. None of this was timed letter by letter; the minutes, hours and weeks are the team's own experience.\n\nNew and part-time colleagues answer in the Bibel TV voice from the start, where it used to take weeks or months.\n\nBy 2026 part of the team used it regularly. Today it is part of daily work there, though not every letter is written with it. Every reply is still read, adapted and sent by a person."
+      "content": "Complex letters with many points at once now take minutes instead of hours, because the assistant gives an immediate starting point. The times come from the team's own experience.\n\nNew and part-time colleagues answer in the Bibel TV voice from the start, where it used to take weeks or months.\n\nBy 2026 part of the team used it regularly. Today, the team tells me, everyone uses it. Every reply is still read, adapted and sent by a person."
     },
     {
       "type": "narrative",
@@ -172,7 +172,7 @@
   "meta": {
     "read_time_minutes": 7,
     "confidential": false,
-    "confidentiality_note": "In production. UI screenshots: Tobias's call, 2026-08-13 — he authored the agent, so he treats publishing its interface as his to decide and does not seek separate approval. TWO THINGS THAT DO NOT FOLLOW FROM AUTHORSHIP, and still bind: (a) the agent runs inside Bibel TV's M365 tenant, so tenant, agent and conversation GUIDs are cropped out of every frame; (b) it drafts in Bibel TV's brand voice, so a published draft can read as their institutional position. Anything stating a position on a contested social topic stays off the site for that reason. Every message shown is invented for the purpose; no real viewer message is ever used. The two holdouts are never described by age or gender (small, identifiable team). Staffing and volume figures are published as approximate by Tobias's decision of 2026-12-22 (team-lead confirmation not stated); whether every staff member uses it stays out. The organization's internal thinking about more automation is not public.",
+    "confidentiality_note": "In production. UI screenshots: Tobias's call, 2026-08-13 — he authored the agent, so he treats publishing its interface as his to decide and does not seek separate approval. TWO THINGS THAT DO NOT FOLLOW FROM AUTHORSHIP, and still bind: (a) the agent runs inside Bibel TV's M365 tenant, so tenant, agent and conversation GUIDs are cropped out of every frame; (b) it drafts in Bibel TV's brand voice, so a published draft can read as their institutional position. Anything stating a position on a contested social topic stays off the site for that reason. Every message shown is invented for the purpose; no real viewer message is ever used. The two holdouts are never described by age or gender (small, identifiable team). Staffing and volume figures are published as approximate by Tobias's decision of 2026-12-22 (team-lead confirmation not stated); that everyone on the team uses it is published with its source, the team (his decision, 2026-12-25). The organization's internal thinking about more automation is not public.",
     "source": "Long-form rewrite 2026-10-22 to docs/voice-treppmann-design-en-2026-10-22.md (Tobias's decision that treppmann.design case studies may be longer stories with takeaways and light humor). Facts: data/verification-log/2026-10-22-bibeltv-copilot-rollout-details.md, data/verification-log/bibeltv-copilot-safety-claims-2026-08-13.md, data/verification-log/2026-08-22-the-copilot-is-a-microsoft-agent-and-the-churn-work.md, data/experiences/bibel-tv-head-of-product-design.md. Every claim is in bibeltv-support-agent.citations.json."
   }
 }
