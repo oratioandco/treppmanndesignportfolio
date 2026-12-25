@@ -1,7 +1,7 @@
 {
   "_generated_by": "engine/bin/export_policy.py in oratioandco/my-cv-tailor — DO NOT EDIT BY HAND",
   "_source": "engine/policy/policy.yaml",
-  "_source_commit": "77dcb770",
+  "_source_commit": "0e6de32f",
   "employers": [
     "Bibel TV",
     "ChurchDesk",
@@ -41,9 +41,9 @@
     {
       "id": "BT-019",
       "kind": "regex",
-      "pattern": "\\b(?:daily work|everyday work|regular use|in use|uses?|used|using)\\b[^.!?\\n]{0,40}?\\b(?:whole|entire) team\\b|\\b(?:whole|entire) team\\b[^.!?\\n]{0,20}?\\b(?:uses?|does|is using)\\b(?! not)|\\b(?:nutzt|nutzen|Alltag)\\b[^.!?\\n]{0,40}?\\bganzen? Team\\b|\\bganzen? Team\\b[^.!?\\n]{0,30}?\\b(?:nutzt|Alltag)\\b",
-      "message": "Adoption claim about a whole team. Not a confirmed figure.",
-      "fix": "\"Part of daily work there, though not every letter is written with it.\" German: \"Heute gehört er dort zum Alltag.\""
+      "pattern": "(?:(?<=[.!?\\n])|\\A)(?![^.!?\\n]*(?:team tells (?:me|us|him)|I(?:'m| am) told|told me|by the team's account|nach Auskunft des Teams|laut Team|sagt das Team))[^.!?\\n]*?(?:\\b(?:daily work|everyday work|regular use|in use|uses?|used|using)\\b[^.!?\\n]{0,40}?\\b(?:whole|entire) team\\b|\\b(?:whole|entire) team\\b[^.!?\\n]{0,20}?\\b(?:uses?|does|is using)\\b(?! not)|\\b(?:nutzt|nutzen|Alltag)\\b[^.!?\\n]{0,40}?\\bganzen? Team\\b|\\bganzen? Team\\b[^.!?\\n]{0,30}?\\b(?:nutzt|Alltag)\\b)",
+      "message": "Adoption claim about a whole team without its source.",
+      "fix": "\"Today, the team tells me, everyone uses it.\" German: \"Laut Team arbeiten heute alle damit.\" Do not add that not every letter is written with it (AD-012)."
     },
     {
       "id": "BT-001",
