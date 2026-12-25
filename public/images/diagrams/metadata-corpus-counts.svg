@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Four counts, as of 9 October 2026: 11,405 sermon clips from 3,504 videos, 3,574 transcripts processed and 91 gott-erklärt articles.">
+  <rect width="1200" height="360" fill="#0b0d12"/>
+  <g font-family="Helvetica,Arial,sans-serif">
+    <text x="600" y="56" fill="#e7e9ee" font-size="22" font-weight="700" text-anchor="middle">The corpus behind the app’s chat</text>
+    <g transform="translate(40 100)"><rect width="265" height="170" rx="16" fill="#22342d" stroke="#4f8f6b" stroke-width="2"/><text x="26" y="88" fill="#bde8cf" font-size="50" font-weight="700">11,405</text><text x="26" y="128" fill="#aeb6c6" font-size="18">sermon clips</text></g>
+    <g transform="translate(325 100)"><rect width="265" height="170" rx="16" fill="#161c28" stroke="#333c50" stroke-width="2"/><text x="26" y="88" fill="#e7e9ee" font-size="50" font-weight="700">3,504</text><text x="26" y="128" fill="#aeb6c6" font-size="18">source videos</text></g>
+    <g transform="translate(610 100)"><rect width="265" height="170" rx="16" fill="#161c28" stroke="#333c50" stroke-width="2"/><text x="26" y="88" fill="#e7e9ee" font-size="50" font-weight="700">3,574</text><text x="26" y="128" fill="#aeb6c6" font-size="18">transcripts processed</text></g>
+    <g transform="translate(895 100)"><rect width="265" height="170" rx="16" fill="#161c28" stroke="#333c50" stroke-width="2"/><text x="26" y="88" fill="#e7e9ee" font-size="50" font-weight="700">91</text><text x="26" y="128" fill="#aeb6c6" font-size="18">gott-erklärt articles</text></g>
+    <text x="600" y="322" fill="#aeb6c6" font-size="16" text-anchor="middle">Counted live on 9 October 2026</text>
+  </g>
+</svg>
